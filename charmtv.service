@@ -1,0 +1,14 @@
+[Unit]
+Description=CharmTV (pyatv over LAN, localhost API)
+After=network.target
+
+[Service]
+Type=simple
+# Edit these two paths to where you cloned the repo:
+WorkingDirectory=/path/to/charmtv
+ExecStart=/path/to/charmtv/.venv/bin/python /path/to/charmtv/bridge.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+# Paired device + credentials — never commit these.
+config.json
+config.json.tmp
+scan_cache.json
+last-screenshot.jpg
+last-screenshot.tmp
+
+# Any environment / secret files.
+*.env
+*.pem
+*.key
+
+# Python.
+.venv/
+__pycache__/
+*.pyc
+
+# Screenshots that show personal content (library titles, account names).
+screenshots/*.jpg
+screenshots/*.jpeg
+screenshots/*.png
+!screenshots/README.md
